@@ -1,0 +1,154 @@
+STRUKTUREREDE LINUX-SERVERLOGS
+================================
+Kilde: linux_server.log | Oct 21 08:00:01 | Vært: b2b-server01 | Proces: systemd | Proces-ID: 1 | Besked: Started B2B API Service.
+Kilde: linux_server.log | Oct 21 08:02:14 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 1842 | Besked: Accepted publickey for itadmin from 192.168.10.25 port 53210 ssh2
+Kilde: linux_server.log | Oct 21 08:02:15 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 1842 | Besked: pam_unix(sshd:session): session opened for user itadmin
+Kilde: linux_server.log | Oct 21 08:05:22 | Vært: b2b-server01 | Proces: b2b-api | Proces-ID: 2201 | Besked: Application started on port 8080
+Kilde: linux_server.log | Oct 21 08:15:11 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 1902 | Besked: Failed password for root from 203.0.113.45 port 48920 ssh2
+  Sikkerhedshændelse: Mislykkede SSH-login
+Kilde: linux_server.log | Oct 21 08:15:15 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 1903 | Besked: Failed password for root from 203.0.113.45 port 48922 ssh2
+  Sikkerhedshændelse: Mislykkede SSH-login
+Kilde: linux_server.log | Oct 21 08:15:19 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 1904 | Besked: Failed password for invalid user test from 203.0.113.45 port 48924 ssh2
+  Sikkerhedshændelse: Loginforsøg med ukendte brugere
+Kilde: linux_server.log | Oct 21 08:20:04 | Vært: b2b-server01 | Proces: systemd | Proces-ID: 1 | Besked: b2b-api.service: Main process exited, status=1/FAILURE
+Kilde: linux_server.log | Oct 21 08:20:05 | Vært: b2b-server01 | Proces: systemd | Proces-ID: 1 | Besked: b2b-api.service: Failed with result 'exit-code'.
+Kilde: linux_server.log | Oct 21 08:20:10 | Vært: b2b-server01 | Proces: systemd | Proces-ID: 1 | Besked: Started B2B API Service.
+Kilde: linux_server.log | Oct 21 08:22:31 | Vært: b2b-server01 | Proces: b2b-api | Proces-ID: 2250 | Besked: Application started on port 8080
+Kilde: linux_server.log | Oct 21 08:35:42 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2010 | Besked: Accepted publickey for itadmin from 192.168.10.25 port 53280 ssh2
+Kilde: linux_server.log | Oct 21 08:50:12 | Vært: b2b-server01 | Proces: kernel | Proces-ID: None | Besked: eth0: Link is Down
+Kilde: linux_server.log | Oct 21 08:50:18 | Vært: b2b-server01 | Proces: kernel | Proces-ID: None | Besked: eth0: Link is Up
+Kilde: linux_server.log | Oct 21 09:05:33 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2144 | Besked: Failed password for root from 203.0.113.45 port 49211 ssh2
+  Sikkerhedshændelse: Mislykkede SSH-login
+Kilde: linux_server.log | Oct 21 09:07:45 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2150 | Besked: Failed password for invalid user guest from 198.51.100.18 port 50144 ssh2
+  Sikkerhedshændelse: Loginforsøg med ukendte brugere
+Kilde: linux_server.log | Oct 21 09:15:10 | Vært: b2b-server01 | Proces: CRON | Proces-ID: 2401 | Besked: (root) CMD (/usr/local/bin/check_api.sh)
+Kilde: linux_server.log | Oct 21 09:15:11 | Vært: b2b-server01 | Proces: b2b-api | Proces-ID: 2250 | Besked: Health check completed successfully
+Kilde: linux_server.log | Oct 21 09:30:05 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2510 | Besked: pam_unix(sshd:session): session closed for user itadmin
+Kilde: linux_server.log | Oct 21 10:00:00 | Vært: b2b-server01 | Proces: systemd | Proces-ID: 1 | Besked: Started Daily Log Rotation.
+Kilde: linux_server.log | Oct 21 10:12:48 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2701 | Besked: Failed password for root from 198.51.100.18 port 50712 ssh2
+  Sikkerhedshændelse: Mislykkede SSH-login
+Kilde: linux_server.log | Oct 21 10:12:52 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2702 | Besked: Failed password for root from 198.51.100.18 port 50714 ssh2
+  Sikkerhedshændelse: Mislykkede SSH-login
+Kilde: linux_server.log | Oct 21 10:20:33 | Vært: b2b-server01 | Proces: b2b-api | Proces-ID: 2250 | Besked: Warning: slow response from order backend
+Kilde: linux_server.log | Oct 21 10:45:01 | Vært: b2b-server01 | Proces: systemd | Proces-ID: 1 | Besked: Stopping B2B API Service...
+Kilde: linux_server.log | Oct 21 10:45:03 | Vært: b2b-server01 | Proces: systemd | Proces-ID: 1 | Besked: Started B2B API Service.
+Kilde: linux_server.log | Oct 21 10:50:12 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2810 | Besked: Failed password for root from 203.0.113.45 port 51010 ssh2
+  Sikkerhedshændelse: Mislykkede SSH-login
+Kilde: linux_server.log | Oct 21 10:50:17 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2811 | Besked: Failed password for root from 203.0.113.45 port 51012 ssh2
+  Sikkerhedshændelse: Mislykkede SSH-login
+Kilde: linux_server.log | Oct 21 10:50:22 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2812 | Besked: Failed password for root from 203.0.113.45 port 51014 ssh2
+  Sikkerhedshændelse: Mislykkede SSH-login
+Kilde: linux_server.log | Oct 21 10:51:03 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2820 | Besked: Invalid user administrator from 198.51.100.18 port 51100
+  Sikkerhedshændelse: Loginforsøg med ukendte brugere
+Kilde: linux_server.log | Oct 21 10:51:08 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2821 | Besked: Failed password for invalid user administrator from 198.51.100.18 port 51102 ssh2
+  Sikkerhedshændelse: Loginforsøg med ukendte brugere
+Kilde: linux_server.log | Oct 21 10:52:14 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2830 | Besked: Invalid user backupadmin from 198.51.100.18 port 51110
+  Sikkerhedshændelse: Loginforsøg med ukendte brugere
+Kilde: linux_server.log | Oct 21 10:52:19 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2831 | Besked: Failed password for invalid user backupadmin from 198.51.100.18 port 51112 ssh2
+  Sikkerhedshændelse: Loginforsøg med ukendte brugere
+Kilde: linux_server.log | Oct 21 10:55:40 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2840 | Besked: Accepted publickey for itadmin from 192.168.10.25 port 53320 ssh2
+Kilde: linux_server.log | Oct 21 10:56:01 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2841 | Besked: Accepted publickey for operator from 192.168.10.26 port 53322 ssh2
+Kilde: linux_server.log | Oct 21 11:05:32 | Vært: b2b-server01 | Proces: sudo | Proces-ID: None | Besked: pam_unix(sudo:auth): authentication failure; user=operator
+  Sikkerhedshændelse: Mislykkede sudo-autentificeringer
+Kilde: linux_server.log | Oct 21 11:05:37 | Vært: b2b-server01 | Proces: sudo | Proces-ID: None | Besked: operator : 3 incorrect password attempts ; TTY=pts/1 ; USER=root ; COMMAND=/usr/bin/systemctl restart b2b-api
+  Sikkerhedshændelse: Mislykkede sudo-autentificeringer
+Kilde: linux_server.log | Oct 21 11:12:18 | Vært: b2b-server01 | Proces: sudo | Proces-ID: None | Besked: pam_unix(sudo:auth): authentication failure; user=operator
+  Sikkerhedshændelse: Mislykkede sudo-autentificeringer
+Kilde: linux_server.log | Oct 21 11:12:23 | Vært: b2b-server01 | Proces: sudo | Proces-ID: None | Besked: operator : 3 incorrect password attempts ; TTY=pts/1 ; USER=root ; COMMAND=/usr/bin/systemctl status b2b-api
+  Sikkerhedshændelse: Mislykkede sudo-autentificeringer
+Kilde: linux_server.log | Oct 21 11:20:05 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2900 | Besked: Failed password for itadmin from 203.0.113.78 port 51420 ssh2
+  Sikkerhedshændelse: Mislykkede SSH-login
+Kilde: linux_server.log | Oct 21 11:20:09 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2901 | Besked: Failed password for itadmin from 203.0.113.78 port 51422 ssh2
+  Sikkerhedshændelse: Mislykkede SSH-login
+Kilde: linux_server.log | Oct 21 11:22:41 | Vært: b2b-server01 | Proces: sshd | Proces-ID: 2910 | Besked: Accepted publickey for itadmin from 192.168.10.25 port 53410 ssh2
+
+STRUKTUREREDE B2B-API-LOGS
+==========================
+timestamp: 2026-10-21T08:05:40 | client_id: C1001 | source_ip: 198.51.100.21 | action: CREATE_ORDER | request_id: REQ-0001 | order_id: ORD-5001 | product_id: PRD-101 | quantity: 5 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T08:07:12 | client_id: C1002 | source_ip: 198.51.100.22 | action: CREATE_ORDER | request_id: REQ-0002 | order_id: ORD-5002 | product_id: PRD-205 | quantity: 10 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T08:09:34 | client_id: C1001 | source_ip: 198.51.100.21 | action: GET_ORDER_STATUS | request_id: REQ-0003 | order_id: ORD-5001 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T08:11:20 | client_id: C1003 | source_ip: 203.0.113.45 | action: CREATE_ORDER | request_id: REQ-0004 | auth_status: FAILED | result: AUTHENTICATION_FAILED | reason: INVALID_API_KEY | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHENTICATION_FAILED
+timestamp: 2026-10-21T08:11:24 | client_id: C1003 | source_ip: 203.0.113.45 | action: CREATE_ORDER | request_id: REQ-0005 | auth_status: FAILED | result: AUTHENTICATION_FAILED | reason: INVALID_API_KEY | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHENTICATION_FAILED
+timestamp: 2026-10-21T08:11:29 | client_id: C1003 | source_ip: 203.0.113.45 | action: CREATE_ORDER | request_id: REQ-0006 | auth_status: FAILED | result: AUTHENTICATION_FAILED | reason: INVALID_API_KEY | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHENTICATION_FAILED
+timestamp: 2026-10-21T08:14:08 | client_id: C1002 | source_ip: 198.51.100.22 | action: GET_ORDER_STATUS | request_id: REQ-0007 | order_id: ORD-9999 | auth_status: AUTHENTICATED | result: NOT_FOUND | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T08:16:42 | client_id: C1004 | source_ip: 198.51.100.24 | action: CREATE_ORDER | request_id: REQ-0008 | order_id: ORD-5004 | product_id: PRD-101 | quantity: 0 | auth_status: AUTHENTICATED | result: INVALID_REQUEST | reason: INVALID_QUANTITY | source_file: b2b_api.log | log_type: b2b
+  Valideringsfejl: quantity skal være større end 0
+timestamp: 2026-10-21T08:19:05 | client_id: C1001 | source_ip: 198.51.100.21 | action: CANCEL_ORDER | request_id: REQ-0009 | order_id: ORD-5001 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T08:21:30 | client_id: C1005 | source_ip: 198.51.100.25 | action: CANCEL_ORDER | request_id: REQ-0010 | order_id: ORD-5001 | auth_status: AUTHENTICATED | result: AUTHORIZATION_FAILED | reason: ORDER_NOT_OWNED | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHORIZATION_FAILED
+timestamp: 2026-10-21T08:24:18 | client_id: C1005 | source_ip: 198.51.100.25 | action: CREATE_ORDER | request_id: REQ-0011 | order_id: ORD-5005 | product_id: PRD-301 | quantity: 2 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T08:28:44 | client_id: C1005 | source_ip: 198.51.100.25 | action: GET_ORDER_STATUS | request_id: REQ-0012 | order_id: ORD-5002 | auth_status: AUTHENTICATED | result: AUTHORIZATION_FAILED | reason: ORDER_NOT_OWNED | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHORIZATION_FAILED
+timestamp: 2026-10-21T08:35:11 | client_id: C1001 | source_ip: 198.51.100.21 | action: GET_ORDER_STATUS | request_id: REQ-0013 | order_id: ORD-5001 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T08:39:26 | client_id: C1004 | source_ip: 198.51.100.24 | action: CREATE_ORDER | request_id: REQ-0014 | order_id: ORD-5006 | product_id: PRD-205 | quantity: 8 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T08:44:02 | client_id: UNKNOWN | source_ip: 203.0.113.46 | action: GET_ORDER_STATUS | request_id: REQ-0015 | auth_status: FAILED | result: AUTHENTICATION_FAILED | reason: MISSING_API_KEY | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHENTICATION_FAILED
+timestamp: 2026-10-21T08:49:15 | client_id: C1003 | source_ip: 198.51.100.23 | action: CREATE_ORDER | request_id: REQ-0016 | order_id: ORD-5007 | product_id: PRD-110 | quantity: 12 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T08:52:40 | client_id: C1001 | source_ip: 198.51.100.21 | action: GET_ORDER_STATUS | request_id: REQ-0017 | order_id: ORD-5001 | auth_status: AUTHENTICATED | result: SERVER_ERROR | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T09:03:19 | client_id: C1002 | source_ip: 198.51.100.22 | action: CREATE_ORDER | request_id: REQ-0018 | order_id: ORD-5008 | product_id: PRD-301 | quantity: 4 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T09:12:07 | client_id: C1005 | source_ip: 198.51.100.25 | action: CANCEL_ORDER | request_id: REQ-0019 | order_id: ORD-5005 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T09:18:35 | client_id: C1003 | source_ip: 198.51.100.23 | action: CREATE_ORDER | request_id: REQ-0020 | order_id: ORD-5009 | product_id: PRD-205 | quantity: -2 | auth_status: AUTHENTICATED | result: INVALID_REQUEST | reason: INVALID_QUANTITY | source_file: b2b_api.log | log_type: b2b
+  Valideringsfejl: quantity skal være større end 0
+timestamp: 2026-10-21T09:25:14 | client_id: C1001 | source_ip: 198.51.100.21 | action: CREATE_ORDER | request_id: REQ-0021 | order_id: ORD-5010 | product_id: PRD-101 | quantity: 6 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T09:32:41 | client_id: C1002 | source_ip: 198.51.100.22 | action: GET_ORDER_STATUS | request_id: REQ-0022 | order_id: ORD-5008 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T09:41:08 | client_id: C1004 | source_ip: 198.51.100.24 | action: CANCEL_ORDER | request_id: REQ-0023 | order_id: ORD-5006 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T09:48:22 | client_id: C1005 | source_ip: 198.51.100.25 | action: CREATE_ORDER | request_id: REQ-0024 | order_id: ORD-5011 | product_id: PRD-110 | quantity: 1 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T10:18:55 | client_id: UNKNOWN | source_ip: 203.0.113.45 | action: CREATE_ORDER | request_id: REQ-0025 | auth_status: FAILED | result: AUTHENTICATION_FAILED | reason: INVALID_API_KEY | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHENTICATION_FAILED
+timestamp: 2026-10-21T10:25:10 | client_id: UNKNOWN | source_ip: 203.0.113.45 | action: GET_ORDER_STATUS | request_id: REQ-0026 | auth_status: FAILED | result: AUTHENTICATION_FAILED | reason: MISSING_API_KEY | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHENTICATION_FAILED
+timestamp: 2026-10-21T10:25:14 | client_id: UNKNOWN | source_ip: 203.0.113.45 | action: GET_ORDER_STATUS | request_id: REQ-0027 | auth_status: FAILED | result: AUTHENTICATION_FAILED | reason: INVALID_API_KEY | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHENTICATION_FAILED
+timestamp: 2026-10-21T10:25:18 | client_id: UNKNOWN | source_ip: 203.0.113.45 | action: GET_ORDER_STATUS | request_id: REQ-0028 | auth_status: FAILED | result: AUTHENTICATION_FAILED | reason: INVALID_API_KEY | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHENTICATION_FAILED
+timestamp: 2026-10-21T10:25:22 | client_id: UNKNOWN | source_ip: 203.0.113.45 | action: GET_ORDER_STATUS | request_id: REQ-0029 | auth_status: FAILED | result: RATE_LIMIT_EXCEEDED | reason: TOO_MANY_REQUESTS | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: RATE_LIMIT_EXCEEDED
+timestamp: 2026-10-21T10:28:31 | client_id: C1002 | source_ip: 198.51.100.22 | action: GET_ORDER_STATUS | request_id: REQ-0030 | order_id: ORD-5007 | auth_status: AUTHENTICATED | result: AUTHORIZATION_FAILED | reason: ORDER_NOT_OWNED | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHORIZATION_FAILED
+timestamp: 2026-10-21T10:29:02 | client_id: C1002 | source_ip: 198.51.100.22 | action: CANCEL_ORDER | request_id: REQ-0031 | order_id: ORD-5007 | auth_status: AUTHENTICATED | result: AUTHORIZATION_FAILED | reason: ORDER_NOT_OWNED | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHORIZATION_FAILED
+timestamp: 2026-10-21T10:35:44 | client_id: C1004 | source_ip: 198.51.100.24 | action: CREATE_ORDER | request_id: REQ-0032 | order_id: ORD-5013 | product_id: PRD-101 | quantity: -5 | auth_status: AUTHENTICATED | result: INVALID_REQUEST | reason: INVALID_QUANTITY | source_file: b2b_api.log | log_type: b2b
+  Valideringsfejl: quantity skal være større end 0
+timestamp: 2026-10-21T10:36:10 | client_id: C1004 | source_ip: 198.51.100.24 | action: CREATE_ORDER | request_id: REQ-0033 | order_id: ORD-5014 | product_id: PRD-101 | quantity: abc | auth_status: AUTHENTICATED | result: INVALID_REQUEST | reason: INVALID_QUANTITY | source_file: b2b_api.log | log_type: b2b
+  Valideringsfejl: quantity skal være et heltal
+timestamp: 2026-10-21T10:40:08 | client_id: C1001 | source_ip: 198.51.100.21 | action: CREATE_ORDER | request_id: REQ-0034 | order_id: ORD-5015 | product_id: PRD-205 | quantity: 3 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T10:43:17 | client_id: C1003 | source_ip: 198.51.100.23 | action: GET_ORDER_STATUS | request_id: REQ-0035 | order_id: ORD-5015 | auth_status: AUTHENTICATED | result: AUTHORIZATION_FAILED | reason: ORDER_NOT_OWNED | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHORIZATION_FAILED
+timestamp: 2026-10-21T10:48:55 | client_id: UNKNOWN | source_ip: 203.0.113.46 | action: CREATE_ORDER | request_id: REQ-0036 | auth_status: FAILED | result: AUTHENTICATION_FAILED | reason: INVALID_API_KEY | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHENTICATION_FAILED
+timestamp: 2026-10-21T10:49:00 | client_id: UNKNOWN | source_ip: 203.0.113.46 | action: CREATE_ORDER | request_id: REQ-0037 | auth_status: FAILED | result: AUTHENTICATION_FAILED | reason: INVALID_API_KEY | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHENTICATION_FAILED
+timestamp: 2026-10-21T10:49:04 | client_id: UNKNOWN | source_ip: 203.0.113.46 | action: CREATE_ORDER | request_id: REQ-0038 | auth_status: FAILED | result: RATE_LIMIT_EXCEEDED | reason: TOO_MANY_REQUESTS | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: RATE_LIMIT_EXCEEDED
+timestamp: 2026-10-21T10:55:20 | client_id: C1005 | source_ip: 198.51.100.25 | action: CANCEL_ORDER | request_id: REQ-0039 | order_id: ORD-5011 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T11:03:12 | client_id: C1002 | source_ip: 198.51.100.22 | action: CREATE_ORDER | request_id: REQ-0040 | order_id: ORD-5016 | product_id: PRD-301 | quantity: 0 | auth_status: AUTHENTICATED | result: INVALID_REQUEST | reason: INVALID_QUANTITY | source_file: b2b_api.log | log_type: b2b
+  Valideringsfejl: quantity skal være større end 0
+timestamp: 2026-10-21T11:08:43 | client_id: C1001 | source_ip: 198.51.100.21 | action: GET_ORDER_STATUS | request_id: REQ-0041 | order_id: ORD-5010 | auth_status: AUTHENTICATED | result: SUCCESS | source_file: b2b_api.log | log_type: b2b
+timestamp: 2026-10-21T11:15:02 | client_id: C1002 | source_ip: 203.0.113.89 | action: GET_ORDER_STATUS | request_id: REQ-0042 | order_id: ORD-5002 | auth_status: FAILED | result: AUTHENTICATION_FAILED | reason: INVALID_API_KEY | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHENTICATION_FAILED
+timestamp: 2026-10-21T11:15:07 | client_id: C1002 | source_ip: 203.0.113.89 | action: GET_ORDER_STATUS | request_id: REQ-0043 | order_id: ORD-5002 | auth_status: FAILED | result: AUTHENTICATION_FAILED | reason: INVALID_API_KEY | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHENTICATION_FAILED
+timestamp: 2026-10-21T11:15:13 | client_id: C1002 | source_ip: 203.0.113.89 | action: GET_ORDER_STATUS | request_id: REQ-0044 | order_id: ORD-5002 | auth_status: FAILED | result: AUTHENTICATION_FAILED | reason: INVALID_API_KEY | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: AUTHENTICATION_FAILED
+timestamp: 2026-10-21T11:15:19 | client_id: C1002 | source_ip: 203.0.113.89 | action: GET_ORDER_STATUS | request_id: REQ-0045 | order_id: ORD-5002 | auth_status: FAILED | result: RATE_LIMIT_EXCEEDED | reason: TOO_MANY_REQUESTS | source_file: b2b_api.log | log_type: b2b
+  Sikkerhedshændelse: RATE_LIMIT_EXCEEDED
+
+SIKKERHEDSOVERSIGT
+
+Linux-serverlog:
+  Mislykkede SSH-login: 10
+  Loginforsøg med ukendte brugere: 6
+  Mislykkede sudo-autentificeringer: 4
+
+B2B-API-log:
+  AUTHENTICATION_FAILED: 13
+  AUTHORIZATION_FAILED: 5
+  RATE_LIMIT_EXCEEDED: 3
+
+BEHANDLINGSRESULTAT
+Loglinjer fundet: 86
+Registreringer behandlet: 86
+Linjer sprunget over: 0

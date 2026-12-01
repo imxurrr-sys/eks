@@ -1,0 +1,1 @@
+# linje 22 og 186 i "main.py"
