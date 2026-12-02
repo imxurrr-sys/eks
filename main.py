@@ -25,8 +25,6 @@ import sys: Gør det mere overskueligt med fx "sys.stderr" ved at skrive fejl og
 from pathlib import Path: Til vores folders og logfiler"
 '''
 
-# DETTE ER BARE EN TEST
-
 # Alle stier laves ud fra placeringen af denne Python-fil.
 BASE_DIR = Path(__file__).resolve().parent
 LOGS_DIR = BASE_DIR / "logs"
